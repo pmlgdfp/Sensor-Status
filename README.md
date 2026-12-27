@@ -6,6 +6,14 @@ State of the radars and other sensors.
 
 ![Sensor Status](images/sensor-status.png)
 
+## Install and use, in short
+
+1. Download [`Sensor-Status-Setup.exe`](download/Sensor-Status-Setup.exe?raw=true), close EuroScope and open the installer. Choose the **Plugins** folder of the package of your vACC.
+2. Open EuroScope: **OTHER SET** > **Plug-ins...** > **Load** > **Sensor-Status.dll**. In the same window, move your displays to the list **Allowed to draw on types**.
+3. The window appears on the radar. Type `.LFRSENSOR` and press <kbd>Enter</kbd> to close it or open it again.
+
+## Introduction
+
 ### What it is
 
 The **Sensor Status** window tells which sensors are giving data.
