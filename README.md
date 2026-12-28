@@ -2,13 +2,15 @@
 
 State of the radars and other sensors.
 
-**English** · [Português](README.pt.md) · [Download](download) · [Manual in PDF](manual/Sensor-Status-Manual-EN.pdf)
+**English** · [Português](README.pt.md) · [Download](https://github.com/pmlgdfp/Sensor-Status/releases/latest) · [Manual in PDF](manual/Sensor-Status-Manual-EN.pdf)
+
+![Downloads](https://img.shields.io/github/downloads/pmlgdfp/Sensor-Status/total?label=downloads)
 
 ![Sensor Status](images/sensor-status.png)
 
 ## Install and use, in short
 
-1. Download [`Sensor-Status-Quick.exe`](download/Sensor-Status-Quick.exe?raw=true), close EuroScope and double-click it. It installs everything by itself.
+1. Download [`Sensor-Status-Quick.exe`](https://github.com/pmlgdfp/Sensor-Status/releases/latest/download/Sensor-Status-Quick.exe), close EuroScope and double-click it. It installs everything by itself.
 2. Open EuroScope: it is already on.
 3. The window appears on the radar. Type `.LFRSENSOR` and press <kbd>Enter</kbd> to close it or open it again.
 
@@ -32,14 +34,14 @@ The **Sensor Status** window tells which sensors are giving data.
 
 ### What there is to download
 
-Everything is on the project page, in the folder [`download`](download). Choose **one** of these files:
+Everything is on the project page, in [Releases](https://github.com/pmlgdfp/Sensor-Status/releases/latest). Choose **one** of these files:
 
 | File | What it is for |
 |---|---|
-| [`Sensor-Status-Quick.exe`](download/Sensor-Status-Quick.exe?raw=true) | Quick. Double-click it and it is done: it finds EuroScope, installs the tool and switches it on. Double-click it again to take it out. |
-| [`Sensor-Status-Setup.exe`](download/Sensor-Status-Setup.exe?raw=true) | Normal. Installer where you choose the folder. |
-| [`Sensor-Status.zip`](download/Sensor-Status.zip?raw=true) | The plug-in, this manual and the licences, to copy by hand. |
-| [`Sensor-Status.dll`](download/Sensor-Status.dll?raw=true) | Only the plug-in. |
+| [`Sensor-Status-Quick.exe`](https://github.com/pmlgdfp/Sensor-Status/releases/latest/download/Sensor-Status-Quick.exe) | Quick. Double-click it and it is done: it finds EuroScope, installs the tool and switches it on. Double-click it again to take it out. |
+| [`Sensor-Status-Setup.exe`](https://github.com/pmlgdfp/Sensor-Status/releases/latest/download/Sensor-Status-Setup.exe) | Normal. Installer where you choose the folder. |
+| [`Sensor-Status.zip`](https://github.com/pmlgdfp/Sensor-Status/releases/latest/download/Sensor-Status.zip) | The plug-in, this manual and the licences, to copy by hand. |
+| [`Sensor-Status.dll`](https://github.com/pmlgdfp/Sensor-Status/releases/latest/download/Sensor-Status.dll) | Only the plug-in. |
 
 ### The quick way
 
